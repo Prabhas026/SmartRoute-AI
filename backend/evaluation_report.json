@@ -1,0 +1,66 @@
+{
+    "total_tests": 5,
+    "successful_tests": 5,
+    "failed_tests": 0,
+    "average_quality": 93.8,
+    "average_relevance": 96.6,
+    "average_completeness": 92.4,
+    "average_latency_seconds": 1.672,
+    "results": [
+        {
+            "id": 1,
+            "category": "Basic Knowledge",
+            "model": "openai/gpt-oss-20b",
+            "latency": 1.595,
+            "relevance": 95.0,
+            "completeness": 90.0,
+            "quality": 92.0,
+            "evaluation_method": "AI",
+            "status": "success"
+        },
+        {
+            "id": 2,
+            "category": "Technical Explanation",
+            "model": "openai/gpt-oss-20b",
+            "latency": 1.453,
+            "relevance": 95.0,
+            "completeness": 90.0,
+            "quality": 92.0,
+            "evaluation_method": "AI",
+            "status": "success"
+        },
+        {
+            "id": 3,
+            "category": "Programming",
+            "model": "openai/gpt-oss-20b",
+            "latency": 1.738,
+            "relevance": 100.0,
+            "completeness": 95.0,
+            "quality": 97.0,
+            "evaluation_method": "AI",
+            "status": "success"
+        },
+        {
+            "id": 4,
+            "category": "Cloud Computing",
+            "model": "openai/gpt-oss-20b",
+            "latency": 1.715,
+            "relevance": 95.0,
+            "completeness": 90.0,
+            "quality": 92.0,
+            "evaluation_method": "AI",
+            "status": "success"
+        },
+        {
+            "id": 5,
+            "category": "Advanced Technical",
+            "model": "openai/gpt-oss-120b",
+            "latency": 1.86,
+            "relevance": 98.0,
+            "completeness": 97.0,
+            "quality": 96.0,
+            "evaluation_method": "AI",
+            "status": "success"
+        }
+    ]
+}

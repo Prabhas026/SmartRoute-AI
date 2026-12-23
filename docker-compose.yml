@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: .
+    container_name: smartroute-backend
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env
+    environment:
+      DATABASE_NAME: /app/data/smartroute.db
+    volumes:
+      - smartroute-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  smartroute-data:
+    external: true

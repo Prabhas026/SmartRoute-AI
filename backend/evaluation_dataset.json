@@ -1,0 +1,65 @@
+
+[
+  {
+    "id": 1,
+    "category": "Basic Knowledge",
+    "prompt": "What is artificial intelligence? Explain in simple words.",
+    "expected_topics": [
+      "machines",
+      "human intelligence",
+      "learning",
+      "decision making"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Technical Explanation",
+    "prompt": "Explain how machine learning works with two real-world examples.",
+    "expected_topics": [
+      "data",
+      "patterns",
+      "training",
+      "predictions",
+      "examples"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Programming",
+    "prompt": "Explain the difference between a list and a tuple in Python.",
+    "expected_topics": [
+      "mutable",
+      "immutable",
+      "ordered",
+      "syntax",
+      "examples"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Cloud Computing",
+    "prompt": "Explain cloud computing and its major advantages.",
+    "expected_topics": [
+      "internet",
+      "servers",
+      "storage",
+      "scalability",
+      "cost"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Advanced Technical",
+    "prompt": "Explain the architecture of a REST API and how HTTP methods are used.",
+    "expected_topics": [
+      "client",
+      "server",
+      "HTTP",
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE",
+      "JSON"
+    ]
+  }
+]
