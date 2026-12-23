@@ -1,6 +1,7 @@
 
 import pytest
 import httpx
+import evaluation
 
 from unittest.mock import AsyncMock, patch
 
@@ -8,6 +9,20 @@ from evaluation import (
     evaluate_response,
     evaluate_response_heuristic
 )
+
+
+# ==========================================
+# FIXTURE: MOCK GROQ API KEY
+# ==========================================
+
+@pytest.fixture(autouse=True)
+def mock_groq_api_key(monkeypatch):
+
+    monkeypatch.setattr(
+        evaluation,
+        "GROQ_API_KEY",
+        "test-groq-api-key"
+    )
 
 
 # ==========================================

@@ -8,6 +8,19 @@ from llm_service import generate_response
 
 
 # ==========================================
+# FIXTURE: MOCK GROQ API KEY
+# ==========================================
+
+@pytest.fixture(autouse=True)
+def mock_groq_api_key(monkeypatch):
+
+    monkeypatch.setattr(
+        "llm_service.GROQ_API_KEY",
+        "test-groq-api-key"
+    )
+
+
+# ==========================================
 # MOCK SUCCESS RESPONSE
 # ==========================================
 
@@ -93,13 +106,9 @@ async def test_fallback_model_success():
             )
 
     assert result["selected_model"] == "openai/gpt-oss-120b"
-
     assert result["response"] == "Test response from LLM."
-
     assert result["input_tokens"] == 10
-
     assert result["output_tokens"] == 20
-
     assert mock_post.await_count == 3
 
 
